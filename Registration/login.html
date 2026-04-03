@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+      <style>
+            body{
+                  font-family: sans-serif;
+                  background-color: whitesmoke;
+                  margin: 0px;
+            }
+            .head{
+                  display: flex;
+                  gap: 70%;
+                  align-items: center;
+                  padding: 1.2% 6%;
+                  background-color: white;
+            }
+            .form-container{
+                  width: 30%;
+                  background-color: white;
+                  border: none;
+                  margin: 3% 10% 10% 30%;
+                  padding: 2% 6% 10% 6%;
+                  box-shadow: 7px 6px 8px gray;
+            }
+            .form-container a{
+                  text-decoration: none;
+                  color: #4A90E2;
+            }
+            .email{
+                  padding: 15px 0px;
+            }
+            .email label{
+                  font-size: 13px;
+            }
+            .email input{
+                  width: 90%;
+                  padding: 10px 20px 10px 6px;
+                  margin-top: 5px;
+                  border-color: gray;
+                  border-width: 1px;
+            }
+            .password{
+                  padding: 15px 0px;
+            }
+            .password label{
+                   font-size: 13px;
+            }
+            .password input{
+                  width: 90%;
+                  padding: 10px 20px 10px 6px;
+                  margin-top: 5px;
+                  border-color: gray;
+                  border-width: 1px;
+            }
+            .forgot{
+                  text-align: right;
+                  margin-bottom: 15px;
+            }
+            .form-container button{
+                  background-color: #4A90E2;
+                  color: white;
+                  width: 100%;
+                  border: none;
+                  padding: 10px ;
+                  margin-bottom: 15px;
+                  font-size: 15px;
+            }
+            .otp a{
+                  text-align: center;
+                  padding-left: 35%;
+            }
+      </style>
+</head>
+<body>
+      <header class="head">
+            <div>
+                   <img src="https://static.naukimg.com/s/0/0/i/naukri-identity/naukriLogo.svg" alt="">
+            </div>
+      </header>
+      <form class="form-container">
+            <h3>Login</h3>
+            <div class="email">
+                  <label for="">Email ID / Username</label><br>
+                  <input type="text" placeholder="Enter Email ID / Username" required>
+            </div>
+            <div class="password">
+                  <label for="">Password</label><br>
+                  <input type="password" placeholder="Enter Password" required>
+            </div>
+            <div class="forgot">
+                  <a href="">forgot password?</a>
+            </div>
+            <button>Login</button>
+            <div class="otp">
+                  <a href="">Use OTP to login</a>
+            </div>
+      </form>
+</body>
+</html>

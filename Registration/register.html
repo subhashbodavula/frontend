@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Document</title>
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <style>
+            body{
+                  font-family: sans-serif;
+                  background-color: whitesmoke;
+                  margin: 0px;
+            }
+            .head{
+                  display: flex;
+                  gap: 70%;
+                  align-items: center;
+                  padding: 1.2% 6%;
+                  background-color: white;
+            }
+            .head .text{
+                  font-weight: 500;
+            }
+            .head .text a{
+                  text-decoration: none;
+                  color: #275DF5;
+            }
+           .profile{
+            width: 50%;
+            background-color: white;
+            margin: 3% 10% 10% 32%;
+            margin-right: 20%;
+            border-radius: 20px;
+            padding: 3% 10% 3% 4%;
+
+           }
+           .profile p{
+            color: #717B9E;
+            font-size: 13px;
+           }
+           .profile .heading p{
+            font-size: 15px;
+           }
+           .profile .name{
+            margin: 5% 0%;
+           }
+           .profile .name input{
+            width: 90%;
+            margin-top: 5px;
+            padding: 12px 50px 12px 12px;
+            border-radius: 15px;
+            border-width: 1px;
+            border-color: #979EC2;
+           }
+           .profile .name input::placeholder{
+            color: #979EC2;
+           }
+           .profile label{
+            font-size: 13px;
+            font-weight: 600;
+           }
+           .status{
+            display: flex;
+            gap: 2%;
+            padding-top: 10px;
+           }
+           .status .experience{
+            display: flex;
+           }
+           .status .fresher{
+            display: flex;
+           }
+           .experience{
+            gap: 20%;
+            /* background-color: black; */
+            align-items: center;
+            padding: 3% 2%;
+            border-width: 2px;
+            border-color: #979EC2;
+            border-radius: 10px;
+           }
+           .experience .experience-info{
+            width: 50%;
+           }
+           .experience .experience-image{
+            width: 10%;
+           }
+           .fresher{
+            gap: 20%;
+             align-items: center;
+            padding: 3% 2%;
+            border-width: 2px;
+            border-color: #979EC2;
+            border-radius: 10px;
+           }
+           .fresher .frehser-info{
+            width: 50%;
+           }
+           .fresher .frehser-image{
+            width: 10%;
+           }
+           .agree{
+            display: flex;
+            align-items: center;
+           }
+           .profile a{
+            text-decoration: none;
+            color: #275DF5;
+           }
+           .profile button{
+            background-color: #BECEFC;
+            color: white;
+            padding: 10px 10px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 999px;
+            border: none;
+           }
+      </style>
+</head>
+<body>
+      <header class="head">
+            <div>
+                  <img src="https://static.naukimg.com/s/0/0/i/naukri-identity/naukriLogo.svg" alt="">
+            </div>
+            <div class="text">
+                  Already Registered? <a href="login.html">Login</a> here
+            </div>
+      </header>
+      <div class="profile">
+            <div class="heading">
+                 <p><span style="font-weight: 600; font-size: 20px;color: black;">Create your Naukri profile</span><br>
+                 Search & apply to jobs from India's No.1 Job Site</p>
+            </div>
+            <div class="name">
+                 <label for="">Full name<span style="color: red;">*</span></label><br>
+                 <input type="text" placeholder="What is your name?" required>
+            </div>
+            <div class="name">
+                 <label for="">Email ID<span style="color: red;">*</span></label><br>
+                 <input type="email" placeholder="Tell us your Email ID" required>
+                 <p>We'll send relevant jobs and updates to this email</p>
+            </div>
+            <div class="name">
+                 <label for="">Password<span style="color: red;">*</span></label><br>
+                 <input type="password" placeholder="(Minimum 6 characters)" required>
+                 <p>This helps your account stay protected</p>
+            </div>
+            <div class="name">
+                  <label for="">Mobile number<span style="color: red;">*</span></label><br>
+                  <input type="tel" name="mobile" placeholder="+91 Enter your mobile number" required>
+                  <p>Recruiters will contact you on this number</p>
+            </div>
+            <h6>Work status<span style="color: red;">*</span></h6>
+            <div class="status">
+                  <div class="experience">
+                        <div class="experience-info">
+                              I'm experienced<br>
+                              <p>I have work experience (excluding internships)</p>
+                        </div>
+                        <div class="experience-imgage">
+                              <img src="https://static.naukimg.com/s/7/104/assets/images/briefcase.bdc5fadf.svg" alt="">
+                        </div>
+                  </div>
+                  <div class="fresher">
+                        <div class="fresher-info">
+                             I'm a fresher <br>
+                             <p>I am a student/ Haven't worked after graduation
+                              </p>
+                        </div>
+                        <div class="fresher-image">
+                              <img src="https://static.naukimg.com/s/7/104/assets/images/schoolbag.a54cbf7a.svg" alt="">
+                        </div>
+                  </div>
+            </div>
+            <div class="agree">
+                  <div>
+                        <label for="response"></label>
+                        <input type="radio" id="response" required>
+                  </div>
+                  <div>
+                        <p>Send me important updates & promotions via SMS, email, and WhatsApp</p>
+                  </div>
+            </div>
+            <p>By clicking Register, you agree to the <a href="">Terms and Conditions & Privacy Policy </a>of Naukri.com</p><br>
+            <button>Register now</button>
+      </div>
+</body>
+</html>
